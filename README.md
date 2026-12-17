@@ -1,25 +1,27 @@
-# BMWDrive
+# BMWDrive v0.2
 
-Lightweight, dependency-free, iOS-first BMW E90 cockpit prototype.
+A lightweight, iOS-first, CarPlay-inspired website for the 2011 BMW 328i E90.
 
-## Included
-- Responsive dashboard designed with an iOS 15-compatible JavaScript baseline.
-- RPM and speed gauge presentation with F1-inspired shift-light strip.
-- User-adjustable shift threshold and redline warning.
-- Local audio-file player using files selected from the device.
-- PWA manifest and basic offline shell caching.
-- 2011 BMW 328i E90 vehicle profile.
+## Version 0.2 focus
+- Car-style launcher with large app tiles and persistent navigation rail.
+- Dedicated music-player screen with now-playing art panel, track list, seek bar, playback controls, shuffle and repeat.
+- Local audio-file selection from iOS Files.
+- Maps shortcut to Apple Maps.
+- Vehicle dashboard screen with RPM/speed presentation and F1-inspired shift-light strip.
+- Responsive portrait/landscape layout, designed for older iOS Safari as well as modern iPhones and iPads.
+- No external JavaScript or CSS dependencies.
 
-## Important limitations
-- Dashboard values are simulated/demo values. No live OBD data is read.
-- iOS Safari does not support Web Bluetooth; a BLE adapter cannot connect directly to this page.
-- Shift lights are display-only and do not control the DME rev limiter or 6L45 transmission.
-- Music playback is for files selected on-device. Apple Music's streaming catalog is not integrated.
-- The SVG icon may not be used as a home-screen icon by every iOS version; a PNG icon can be added in a later asset pass.
+## Limitations
+- This is a CarPlay-inspired PWA, not Apple's certified CarPlay interface and not a native CarPlay app. A website cannot replace the system CarPlay experience.
+- The music player currently plays user-selected local audio files. Apple Music's protected streaming catalog is not available to this standalone website.
+- Phone tile is a placeholder; websites cannot take over the iPhone's system calling interface.
+- Vehicle gauges are demo-only; no live OBD connection is active.
+- iOS Safari does not support Web Bluetooth, so a BLE OBD adapter requires a separate supported bridge.
+- Shift lights are display-only and do not control the DME rev limiter or transmission.
 
-## Enable GitHub Pages
-Open repository **Settings → Pages**. Choose **Deploy from a branch**, select **main** and **/(root)**, then save.
+## GitHub Pages
+Repository Settings → Pages → Deploy from a branch → `main` → `/(root)`.
 
-Expected site address: https://manja479.github.io/BMWDRIVE/
+Expected URL: https://manja479.github.io/BMWDRIVE/
 
-When Pages reports deployment complete, open the HTTPS address in Safari → Share → Add to Home Screen. Launch BMWDrive from the Home Screen icon for standalone display.
+Open the HTTPS URL in Safari, tap Share → Add to Home Screen, then launch from the Home Screen for standalone display.
