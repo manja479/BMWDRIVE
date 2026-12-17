@@ -6,6 +6,7 @@ An iOS-first, CarPlay-inspired website/PWA for the 2011 BMW 328i E90.
 - First-launch device setup for iPod touch 7, iPad mini 6, or iPhone 16e.
 - CarPlay Ultra-inspired launcher with colorful layered wallpaper, native-style rounded app icons, status row, and device-adaptive sizing.
 - Integrated translucent quick-launch dock inside the home screen for Maps, Music, Phone, and the app launcher; the separate navigation rail is hidden on the home screen and retained in app views.
+- Refined launcher and dock icon rendering with crisp inline SVG artwork, layered highlights, rounded icon edges, subtle depth, and reduced-motion support.
 - Dedicated Now Playing tile and Apple Music web-player shortcut.
 - Saves the selected display profile on the device; change it later in Settings.
 - Device-specific layout rules, including a compact iPod profile and expanded iPad layout.
