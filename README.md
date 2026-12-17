@@ -1,10 +1,11 @@
-# BMWDrive v0.4
+# BMWDrive v0.5
 
 An iOS-first, CarPlay-inspired website/PWA for the 2011 BMW 328i E90.
 
 ## v0.3
 - First-launch device setup for iPod touch 7, iPad mini 6, or iPhone 16e.
-- CarPlay Ultra-inspired landscape launcher with colorful wallpaper, native-style rounded app icons, top status row, and device-adaptive icon sizing.
+- CarPlay Ultra-inspired launcher with colorful layered wallpaper, native-style rounded app icons, status row, and device-adaptive sizing.
+- Integrated translucent quick-launch dock inside the home screen for Maps, Music, Phone, and the app launcher; the separate navigation rail is hidden on the home screen and retained in app views.
 - Dedicated Now Playing tile and Apple Music web-player shortcut.
 - Saves the selected display profile on the device; change it later in Settings.
 - Device-specific layout rules, including a compact iPod profile and expanded iPad layout.
