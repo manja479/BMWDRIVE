@@ -1,4 +1,4 @@
-# BMWDrive v0.5
+# BMWDrive v0.6
 
 An iOS-first, CarPlay-inspired website/PWA for the 2011 BMW 328i E90.
 
@@ -10,6 +10,8 @@ An iOS-first, CarPlay-inspired website/PWA for the 2011 BMW 328i E90.
 - Dedicated Now Playing tile and Apple Music web-player shortcut.
 - Saves the selected display profile on the device; change it later in Settings.
 - Device-specific layout rules, including a compact iPod profile and expanded iPad layout.
+- Landscape-first full-screen cockpit layout for all three profiles, with a five-column/two-row home launcher, adjusted dock and safe compact sizing for short landscape screens.
+- Landscape music layout keeps Now Playing and Up Next side-by-side; portrait remains supported as an alternate layout.
 - Car-style home launcher, persistent navigation rail, and dedicated music screen.
 - Local audio selection, playlist, playback controls, shuffle, repeat, and seek.
 - Apple Maps shortcut and demo-only vehicle display.
@@ -28,4 +30,4 @@ GitHub Pages: Repository Settings → Pages → Deploy from a branch → `main` 
 
 Expected URL: https://manja479.github.io/BMWDRIVE/
 
-Open the HTTPS URL in Safari, tap Share → Add to Home Screen, then launch the Home Screen icon for standalone display. The first launch asks you to select your device profile. The home screen uses a five-column, two-row launcher in landscape and adapts to portrait layouts.
+Open the HTTPS URL in Safari, tap Share → Add to Home Screen, then launch the Home Screen icon for standalone display. The first launch asks you to select your device profile. The home screen uses a landscape-first five-column, two-row launcher with device-specific icon sizing, and adapts to portrait layouts when rotated vertically.
