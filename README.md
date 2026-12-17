@@ -1,4 +1,4 @@
-# BMWDrive v0.7
+# BMWDrive v0.8
 
 An iOS-first, CarPlay-inspired website/PWA for the 2011 BMW 328i E90.
 
@@ -12,6 +12,7 @@ An iOS-first, CarPlay-inspired website/PWA for the 2011 BMW 328i E90.
 - Device-specific layout rules, including a compact iPod profile and expanded iPad layout.
 - Landscape-first full-screen cockpit layout for all three profiles, with a five-column/two-row home launcher, adjusted dock and safe compact sizing for short landscape screens.
 - Screenshot QA hotfix: force inactive screens to remain hidden, keep the home launcher isolated from the Music screen, and enforce square app-icon dimensions with non-collapsing SVG artwork.
+- Added a unified Driving Mode with quick links to Apple Maps, Music, and vehicle gauges, plus an on-device maintenance reminder note. Vehicle readings remain explicitly labeled demo data.
 - Landscape music layout keeps Now Playing and Up Next side-by-side; portrait remains supported as an alternate layout.
 - Car-style home launcher, persistent navigation rail, and dedicated music screen.
 - Local audio selection, playlist, playback controls, shuffle, repeat, and seek.
