@@ -67,6 +67,73 @@
 .ultra-app{transition:transform .16s ease,filter .16s ease}
 .ultra-app:active{filter:brightness(1.12);transform:scale(.94)}
 @media(prefers-reduced-motion:reduce){.ultra-app{transition:none}}
+
+/* Landscape-first cockpit layout across iPod touch 7, iPhone 16e and iPad mini 6 */
+html,body{width:100%;height:100%;min-height:0}
+body{overscroll-behavior:none}
+.shell{width:100%;max-width:none;min-height:0;height:100vh;height:100dvh;padding:clamp(5px,1.2vw,14px);gap:clamp(6px,1vw,12px)}
+.shell.home-active{grid-template-columns:minmax(0,1fr)}
+.shell.home-active>.main{gap:0}
+.shell.home-active>.main>.topbar{display:none}
+.ultra-home{width:100%;height:100%;border-radius:clamp(14px,2.2vw,25px)}
+.ultra-status{height:clamp(34px,6vh,48px)}
+.ultra-appgrid{grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));inset:clamp(40px,7vh,58px) clamp(12px,2vw,24px) clamp(27px,5vh,38px) clamp(62px,7vw,88px);gap:clamp(2px,.8vw,12px) clamp(5px,1.2vw,16px)}
+.ultra-app{gap:clamp(2px,.7vh,7px);font-size:clamp(10px,1.2vw,14px)}
+.ultra-icon{width:clamp(44px,8.5vh,82px);height:clamp(44px,8.5vh,82px);border-radius:23%}
+.ultra-dock{width:clamp(46px,5.8vw,66px);padding:clamp(42px,8vh,76px) 6px 10px;gap:clamp(5px,1.2vh,11px)}
+.dock-app{width:clamp(32px,5.5vh,46px);height:clamp(32px,5.5vh,46px)}
+.ultra-status{padding-left:clamp(60px,7vw,82px)}
+.homefooter{min-height:26px}
+.shell[data-device="ipod"] .ultra-appgrid{inset:39px 9px 26px 56px;gap:2px 5px}
+.shell[data-device="ipod"] .ultra-icon{width:clamp(42px,8vh,57px);height:clamp(42px,8vh,57px)}
+.shell[data-device="ipod"] .ultra-app{font-size:10px}
+.shell[data-device="iphone"] .ultra-appgrid{inset:clamp(40px,7vh,58px) 14px clamp(27px,5vh,38px) 65px}
+.shell[data-device="iphone"] .ultra-icon{width:clamp(50px,9vh,76px);height:clamp(50px,9vh,76px)}
+.shell[data-device="ipad"] .ultra-appgrid{inset:clamp(55px,8vh,72px) 32px 40px 92px;gap:clamp(8px,1.4vw,20px)}
+.shell[data-device="ipad"] .ultra-icon{width:clamp(76px,9vh,106px);height:clamp(76px,9vh,106px)}
+.shell[data-device="ipad"] .ultra-dock{width:76px;padding-top:clamp(60px,10vh,95px)}
+.shell[data-device="ipad"] .dock-app{width:50px;height:50px}
+@media(orientation:landscape){
+  .shell{grid-template-columns:clamp(54px,6vw,76px) minmax(0,1fr)}
+  .shell.home-active{grid-template-columns:minmax(0,1fr)}
+  .homegrid{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr))}
+  .musicview{grid-template-columns:minmax(0,1fr) minmax(210px,34%)}
+  .musicmain{padding:clamp(10px,1.6vw,18px)}
+}
+@media(orientation:landscape) and (max-height:420px){
+  .shell{padding:4px;gap:5px}
+  .ultra-home{border-radius:13px}
+  .ultra-status{height:30px;padding-top:3px;padding-bottom:3px}
+  .ultra-appgrid{inset:34px 8px 22px 53px;gap:0 4px}
+  .ultra-icon{width:clamp(38px,12vh,50px);height:clamp(38px,12vh,50px)}
+  .ultra-app{font-size:9px;gap:1px}
+  .ultra-dock{width:45px;padding:38px 5px 5px;gap:5px}
+  .dock-app{width:30px;height:30px}
+  .ultra-status{padding-left:53px}
+  .homefooter{display:none}
+  .musicview{grid-template-columns:minmax(0,1fr) minmax(155px,32%);gap:6px}
+  .musicmain{padding:7px}
+  .albumart{width:min(23vh,105px);margin:0 auto 5px;border-radius:14px;font-size:38px}
+  .trackmeta h2{font-size:14px}
+  .controls{gap:8px;margin:4px 0}
+  .control{width:30px;height:30px;font-size:18px}
+  .control.play{width:38px;height:38px}
+  .musiclist{padding:9px}
+  .topbar{padding:0 4px}
+}
+@media(orientation:landscape) and (min-height:421px) and (max-height:600px){
+  .homefooter{display:none}
+  .ultra-appgrid{inset:40px 12px 24px 60px}
+}
+@media(orientation:portrait){
+  .shell{width:100%;max-width:none;min-height:0;grid-template-columns:54px minmax(0,1fr);padding:6px;gap:6px}
+  .shell.home-active{grid-template-columns:minmax(0,1fr)}
+  .shell.home-active>.main>.topbar{display:none}
+  .ultra-appgrid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr));inset:43px 10px 28px 54px}
+  .shell[data-device="ipad"] .ultra-appgrid{grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));inset:52px 18px 30px 70px}
+  .homefooter{display:flex}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 </style></head>
 <body><div class="devicegate" id="deviceGate"><div class="gatebox"><div class="gatebrand">BMWDRIVE · DEVICE SETUP</div><h1>Choose your display</h1><p>BMWDrive will tune its layout and touch controls for the device you are using. You can change this later in Settings.</p><div class="devicechoices"><button class="devicechoice" data-device-choice="ipod"><span class="deviceglyph">▯</span><b>iPod touch 7</b><small>Compact cockpit</small></button><button class="devicechoice" data-device-choice="ipad"><span class="deviceglyph">▭</span><b>iPad mini 6</b><small>Expanded cockpit</small></button><button class="devicechoice" data-device-choice="iphone"><span class="deviceglyph">▯</span><b>iPhone 16e</b><small>Phone cockpit</small></button></div><p class="gatenote">This setting changes the interface layout only. It does not detect or connect to your vehicle.</p></div></div><div class="shell" id="shell">
 <aside class="rail"><div class="clock" id="clock">--:--</div><button class="railbtn active" data-view="home" aria-label="Home">⌂</button><button class="railbtn" data-view="music" aria-label="Music">♫</button><button class="railbtn" data-view="dashboard" aria-label="Vehicle">◉</button><button class="railbtn" data-view="settings" aria-label="Settings">⚙</button><div class="railbottom"><button class="railbtn" id="homeBtn" aria-label="Home screen">▦</button></div></aside>
