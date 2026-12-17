@@ -1,9 +1,11 @@
-# BMWDrive v0.3
+# BMWDrive v0.4
 
 An iOS-first, CarPlay-inspired website/PWA for the 2011 BMW 328i E90.
 
 ## v0.3
 - First-launch device setup for iPod touch 7, iPad mini 6, or iPhone 16e.
+- CarPlay Ultra-inspired landscape launcher with colorful wallpaper, native-style rounded app icons, top status row, and device-adaptive icon sizing.
+- Dedicated Now Playing tile and Apple Music web-player shortcut.
 - Saves the selected display profile on the device; change it later in Settings.
 - Device-specific layout rules, including a compact iPod profile and expanded iPad layout.
 - Car-style home launcher, persistent navigation rail, and dedicated music screen.
@@ -13,7 +15,7 @@ An iOS-first, CarPlay-inspired website/PWA for the 2011 BMW 328i E90.
 
 ## Important limitations
 - This is a CarPlay-inspired PWA, not Apple's certified CarPlay interface or a native CarPlay app.
-- Music playback is for audio files selected by the user. Apple Music's protected streaming catalog is not exposed to this standalone website.
+- Local audio files play inside BMWDrive. The Apple Music button opens https://music.apple.com/ in Apple's web player; sign in there to use your subscription. Without Apple developer credentials and MusicKit setup, the protected Apple Music catalog cannot be embedded in BMWDrive.
 - The Phone tile is a placeholder; a website cannot take over iOS system calling.
 - Vehicle readings are demonstration-only. No live OBD connection is active.
 - iOS Safari does not support Web Bluetooth. A BLE OBD adapter needs a supported native bridge or gateway.
@@ -24,4 +26,4 @@ GitHub Pages: Repository Settings → Pages → Deploy from a branch → `main` 
 
 Expected URL: https://manja479.github.io/BMWDRIVE/
 
-Open the HTTPS URL in Safari, tap Share → Add to Home Screen, then launch the Home Screen icon for standalone display. The first launch asks you to select your device profile.
+Open the HTTPS URL in Safari, tap Share → Add to Home Screen, then launch the Home Screen icon for standalone display. The first launch asks you to select your device profile. The home screen uses a five-column, two-row launcher in landscape and adapts to portrait layouts.
